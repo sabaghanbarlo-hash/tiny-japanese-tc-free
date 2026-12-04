@@ -1,0 +1,59 @@
+1
+00:00:18,384 --> 00:00:24,716
+こんばんは。初めまして。Mikaです。
+Good evening. Nice to meet you. I’m Mika.
+
+2
+00:00:26,116 --> 00:00:32,256
+こんばんは。初めまして。Alexです。
+Good evening. Nice to meet you. I’m Alex.
+
+3
+00:00:33,656 --> 00:00:38,044
+Alexは どこの 国から 来ましたか。
+What country did you come from, Alex?
+
+4
+00:00:38,144 --> 00:00:43,084
+私は 外国から 来ました。Mikaは？
+I came from abroad. How about you, Mika?
+
+5
+00:00:44,084 --> 00:00:47,752
+私は 日本から 来ました。
+I came from Japan.
+
+6
+00:00:47,852 --> 00:00:52,816
+日本ですか。日本は いい 国ですね。
+Japan? Japan is a nice country.
+
+7
+00:01:01,521 --> 00:01:06,701
+はい。日本は とても いい 国です。
+Yes. Japan is a very nice country.
+
+8
+00:01:08,101 --> 00:01:11,289
+パーティーは 楽しいですか。
+Is the party fun?
+
+9
+00:01:11,389 --> 00:01:17,265
+はい、とても 楽しいです。Alexは？
+Yes, it’s very fun. How about you, Alex?
+
+10
+00:01:18,265 --> 00:01:22,437
+はい。パーティーは 好きです。
+Yes. I like parties.
+
+11
+00:01:23,837 --> 00:01:29,065
+そうですか。よろしくお願いします。
+I see. It’s nice to meet you.
+
+12
+00:01:30,665 --> 00:01:35,581
+ありがとう。よろしくお願いします。
+Thank you. It’s nice to meet you.

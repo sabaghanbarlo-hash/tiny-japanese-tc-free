@@ -1,0 +1,49 @@
+1
+00:00:18,288 --> 00:00:23,204
+こんにちは。 趣味は 何ですか。
+Hello. What is your hobby?
+
+2
+00:00:24,604 --> 00:00:30,312
+私は 音楽が 好きです。 歌うのも 好きです。
+I like music. I like singing, too.
+
+3
+00:00:31,712 --> 00:00:38,380
+私も 音楽が 好きです。 歌うのは 楽しいですね。
+I like music, too. Singing is fun, isn't it?
+
+4
+00:00:38,480 --> 00:00:43,132
+本当ですか。 ここで 歌いますか。
+Really? Do you sing here?
+
+5
+00:00:44,132 --> 00:00:48,064
+はい、ここで よく 歌います。
+Yes, I often sing here.
+
+6
+00:00:56,769 --> 00:01:00,053
+週末も ここに 来ます。
+I come here on weekends, too.
+
+7
+00:01:01,453 --> 00:01:05,049
+いつも 一人で 歌いますか。
+Do you always sing alone?
+
+8
+00:01:06,449 --> 00:01:10,285
+いいえ、友達と 歌います。
+No, I sing with friends.
+
+9
+00:01:11,685 --> 00:01:15,545
+じゃあ、一緒に 歌いませんか。
+Then, would you like to sing together?
+
+10
+00:01:16,945 --> 00:01:21,237
+ぜひ。 とても 嬉しいです。
+I’d love to. I’m very happy.
