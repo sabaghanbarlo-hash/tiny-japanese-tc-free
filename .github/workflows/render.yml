@@ -1,0 +1,94 @@
+name: Render Tiny 1000 lesson videos
+
+on:
+  workflow_dispatch:
+    inputs:
+      from:
+        description: "First lesson number"
+        required: true
+      to:
+        description: "Last lesson number"
+        required: true
+      chunks:
+        description: "Parallel jobs"
+        required: true
+        default: "6"
+
+permissions:
+  contents: write
+
+jobs:
+  prep:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: sabaghanbarlo-hash/tiny-japanese-youtube
+          path: gen
+      - id: m
+        env:
+          FROM: ${{ github.event.inputs.from }}
+          TO: ${{ github.event.inputs.to }}
+          CHUNKS: ${{ github.event.inputs.chunks }}
+        run: |
+          python3 - <<'PY'
+          import glob, os, json, re
+          lo, hi, n = int(os.environ["FROM"]), int(os.environ["TO"]), int(os.environ["CHUNKS"])
+          fs = [f for f in sorted(glob.glob("gen/stories/cs-tc-*.txt")) if lo <= int(re.search(r"cs-tc-(\d+)", f).group(1)) <= hi]
+          chunks = [" ".join(os.path.basename(x)[:-4] for x in fs[i::n]) for i in range(n)]
+          chunks = [c for c in chunks if c]
+          open(os.environ["GITHUB_OUTPUT"], "a").write("matrix=" + json.dumps({"files": chunks}) + "\n")
+          print(len(fs), "stories in", len(chunks), "chunks")
+          PY
+
+  render:
+    needs: prep
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.prep.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: sabaghanbarlo-hash/tiny-japanese-youtube
+          path: gen
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install system packages
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-noto-cjk
+      - name: Install Python packages
+        run: pip install -r gen/requirements.txt
+      - name: Render this chunk
+        env:
+          STRICT_VOICE: "1"
+          FILES: ${{ matrix.files }}
+        run: |
+          mkdir -p out
+          : > failed.txt
+          cd gen
+          for b in $FILES; do
+            echo "== $b"
+            if python story/lesson.py "stories/$b.txt" -o ../out; then
+              python story/make_cover.py "stories/$b.txt" "../out/$b.thumbnail.png" || true
+              echo "ok $b"
+            else
+              echo "$b" >> ../failed.txt
+            fi
+          done
+      - name: Publish to docs/videos
+        run: |
+          mkdir -p docs/videos
+          cp out/* docs/videos/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/videos
+          git commit -m "Publish lesson videos" || exit 0
+          for i in 1 2 3 4 5 6 7 8; do git pull --rebase origin main && git push && break || sleep $((RANDOM % 20 + 5)); done
+      - name: Report failures
+        run: |
+          if [ -s failed.txt ]; then echo "Failed:"; cat failed.txt; exit 1; fi
