@@ -1,0 +1,54 @@
+1
+00:00:18,228 --> 00:00:23,288
+初めまして。私は Mika です。
+Nice to meet you. I’m Mika.
+
+2
+00:00:24,288 --> 00:00:29,276
+初めまして。私は Alex です。
+Nice to meet you. I’m Alex.
+
+3
+00:00:29,376 --> 00:00:33,020
+Alexは 学生ですか。
+Are you a student, Alex?
+
+4
+00:00:33,120 --> 00:00:38,756
+はい、学生です。Mikaも 学生ですか。
+Yes, I am. Are you a student too, Mika?
+
+5
+00:00:39,756 --> 00:00:46,784
+はい、私も 学生です。今日の 授業は 日本語ですか。
+Yes, I’m a student too. Is today’s class Japanese?
+
+6
+00:00:55,489 --> 00:00:59,349
+はい、日本語の 授業です。
+Yes, it’s a Japanese class.
+
+7
+00:01:00,749 --> 00:01:03,985
+日本語は 好きですか。
+Do you like Japanese?
+
+8
+00:01:04,085 --> 00:01:09,697
+はい、とても 好きです。Mikaは どうですか。
+Yes, I like it a lot. How about you, Mika?
+
+9
+00:01:11,097 --> 00:01:16,733
+私も 好きです。授業は 楽しいです。
+I like it too. The class is fun.
+
+10
+00:01:16,833 --> 00:01:21,677
+そうですか。よろしくお願いします。
+I see. I look forward to getting to know you.
+
+11
+00:01:21,777 --> 00:01:25,061
+よろしくお願いします。
+I look forward to getting to know you too.

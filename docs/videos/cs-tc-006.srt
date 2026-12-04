@@ -1,0 +1,59 @@
+1
+00:00:18,672 --> 00:00:23,540
+こんにちは。 私は Mika です。
+Hello. I'm Mika.
+
+2
+00:00:24,940 --> 00:00:31,896
+初めまして。 Alex です。 よろしくお願いします。
+Nice to meet you. I'm Alex. Pleased to meet you.
+
+3
+00:00:32,896 --> 00:00:36,204
+友達から 聞きました。
+I heard about you from our friend.
+
+4
+00:00:36,304 --> 00:00:39,852
+私も 友達から 聞きました。
+I heard about you from our friend too.
+
+5
+00:00:42,952 --> 00:00:47,316
+この 店の コーヒーは おいしいですか。
+Is the coffee at this shop good?
+
+6
+00:00:48,316 --> 00:00:54,024
+はい、とても おいしいです。 お茶も あります。
+Yes, it's very good. They have tea too.
+
+7
+00:01:05,329 --> 00:01:09,093
+じゃあ、何か 飲みませんか。
+Well then, would you like something to drink?
+
+8
+00:01:10,093 --> 00:01:15,033
+いいですね。 私は お茶を 飲みます。
+Sounds good. I'll have tea.
+
+9
+00:01:16,433 --> 00:01:19,405
+お茶が 好きですか。
+Do you like tea?
+
+10
+00:01:19,505 --> 00:01:24,781
+はい、好きです。 コーヒーも 好きです。
+Yes, I do. I like coffee too.
+
+11
+00:01:25,781 --> 00:01:30,793
+そうですか。 一緒に 飲みましょう。
+I see. Let's have a drink together.
+
+12
+00:01:30,893 --> 00:01:34,585
+はい。 ありがとう。
+Sure. Thanks.
