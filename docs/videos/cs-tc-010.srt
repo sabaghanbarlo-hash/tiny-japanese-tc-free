@@ -1,0 +1,49 @@
+1
+00:00:18,048 --> 00:00:24,068
+こんにちは、 Alex。 駅で 会いましたね。
+Hello, Alex. We met at the station, didn’t we?
+
+2
+00:00:25,468 --> 00:00:31,632
+こんにちは、 Mika。 今日、会えて 嬉しい です。
+Hello, Mika. I’m happy we met today.
+
+3
+00:00:33,032 --> 00:00:38,740
+今日 は 楽しかった です。 どこへ 行きますか。
+Today was fun. Where are you going?
+
+4
+00:00:38,840 --> 00:00:44,140
+家へ 帰ります。 あなた は どこへ 行きますか。
+I’m going home. Where are you going?
+
+5
+00:00:45,540 --> 00:00:51,872
+私 も 家へ 帰ります。 今日 は いい 天気 です ね。
+I’m going home too. The weather is nice today, isn’t it?
+
+6
+00:01:00,977 --> 00:01:05,293
+そう です ね。 また 会いましょう。
+That’s right. Let’s meet again.
+
+7
+00:01:06,293 --> 00:01:11,713
+はい。 来週、駅で 会いませんか。
+Yes. Would you like to meet at the station next week?
+
+8
+00:01:12,713 --> 00:01:17,533
+もちろん。 来週 は 大丈夫 です。
+Of course. Next week works for me.
+
+9
+00:01:17,633 --> 00:01:22,933
+よかった です。 じゃあ、また 来週。
+Great. See you next week, then.
+
+10
+00:01:23,033 --> 00:01:26,701
+はい。 さようなら。
+Yes. Goodbye.
