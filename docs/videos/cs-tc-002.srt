@@ -1,0 +1,49 @@
+1
+00:00:18,324 --> 00:00:25,496
+初めまして。Mikaです。よろしくお願いします。
+Nice to meet you. I'm Mika. I look forward to getting to know you.
+
+2
+00:00:26,496 --> 00:00:33,740
+初めまして。Alexです。今日、ここに 来ました。
+Nice to meet you. I'm Alex. I came here today.
+
+3
+00:00:33,840 --> 00:00:37,484
+日本語を 勉強しますか。
+Do you study Japanese?
+
+4
+00:00:37,584 --> 00:00:44,012
+はい、少し 勉強します。英語も 勉強しますか。
+Yes, I study a little. Do you study English too?
+
+5
+00:00:45,012 --> 00:00:49,664
+はい、大学で 英語を 勉強します。
+Yes, I study English at university.
+
+6
+00:00:58,369 --> 00:01:04,845
+日本語は 難しいです。でも、とても 楽しいです。
+Japanese is difficult. But it's a lot of fun.
+
+7
+00:01:06,245 --> 00:01:09,265
+英語は どうですか。
+How about English?
+
+8
+00:01:09,365 --> 00:01:15,217
+英語も 楽しいです。日本語を 少し 話します。
+English is fun too. I speak a little Japanese.
+
+9
+00:01:16,617 --> 00:01:21,989
+じゃあ、一緒に 日本語と 英語を 話しませんか。
+Then, would you like to speak Japanese and English together?
+
+10
+00:01:22,089 --> 00:01:27,245
+はい、ぜひ。今日から 友達です。
+Yes, I'd love to. We're friends starting today.

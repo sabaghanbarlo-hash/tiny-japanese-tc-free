@@ -1,0 +1,59 @@
+1
+00:00:18,096 --> 00:00:22,580
+こんにちは。初めまして。
+Hello. Nice to meet you.
+
+2
+00:00:23,980 --> 00:00:28,176
+こんにちは。初めまして。
+Hello. Nice to meet you.
+
+3
+00:00:29,576 --> 00:00:35,068
+私は Mika です。名前は 何 ですか。
+I’m Mika. What is your name?
+
+4
+00:00:35,168 --> 00:00:40,276
+Alex です。よろしくお願いします。
+I’m Alex. Nice to meet you.
+
+5
+00:00:41,676 --> 00:00:44,816
+仕事は 何 ですか。
+What do you do for work?
+
+6
+00:00:44,916 --> 00:00:50,984
+私は 会社の 社員 です。会社で 働いています。
+I’m a company employee. I work at a company.
+
+7
+00:00:59,689 --> 00:01:05,589
+そうですか。私は 学校の 先生 です。
+I see. I’m a teacher at a school.
+
+8
+00:01:06,989 --> 00:01:10,993
+先生の 仕事は 忙しい ですか。
+Is a teacher’s job busy?
+
+9
+00:01:11,093 --> 00:01:15,193
+はい、でも とても 楽しい です。
+Yes, but it’s very fun.
+
+10
+00:01:16,193 --> 00:01:21,277
+いいですね。私も 仕事が 好き です。
+That’s nice. I like my job too.
+
+11
+00:01:22,677 --> 00:01:26,609
+今日 ここで 話せて 嬉しい です。
+I’m happy we could talk here today.
+
+12
+00:01:26,709 --> 00:01:31,889
+私も 嬉しい です。また 話しましょう。
+I’m happy too. Let’s talk again.
