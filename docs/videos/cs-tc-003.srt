@@ -1,0 +1,59 @@
+1
+00:00:18,072 --> 00:00:24,980
+こんばんは。初めまして。私は Mika です。
+Good evening. Nice to meet you. I’m Mika.
+
+2
+00:00:26,380 --> 00:00:33,168
+こんばんは。Alex です。よろしくお願いします。
+Good evening. I’m Alex. Nice to meet you.
+
+3
+00:00:34,568 --> 00:00:38,476
+Alex は どこから 来ましたか。
+Where are you from, Alex?
+
+4
+00:00:38,576 --> 00:00:43,756
+外国から 来ました。町は 大きいです。
+I’m from another country. My town is big.
+
+5
+00:00:44,756 --> 00:00:50,392
+そうですか。私は 京都から 来ました。
+I see. I’m from Kyoto.
+
+6
+00:00:51,792 --> 00:00:54,572
+京都は どうですか。
+What is Kyoto like?
+
+7
+00:01:03,277 --> 00:01:08,193
+京都は とても きれいで、楽しい 町です。
+Kyoto is a very beautiful, fun town.
+
+8
+00:01:09,593 --> 00:01:13,213
+京都の 和食は おいしいですか。
+Is the Japanese food in Kyoto good?
+
+9
+00:01:13,313 --> 00:01:20,029
+はい、とても おいしいです。私は 和食が 好きです。
+Yes, it’s very good. I like Japanese food.
+
+10
+00:01:21,029 --> 00:01:26,737
+私も 和食が 好きです。京都に 行きたいです。
+I like Japanese food too. I want to go to Kyoto.
+
+11
+00:01:28,137 --> 00:01:34,205
+明日 京都に 行きます。Alex も 行きますか。
+I’m going to Kyoto tomorrow. Are you going too, Alex?
+
+12
+00:01:34,305 --> 00:01:38,693
+はい、私も 明日 京都に 行きます。
+Yes, I’m going to Kyoto tomorrow too.
